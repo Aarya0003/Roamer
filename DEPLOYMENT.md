@@ -1,4 +1,4 @@
-# Deployment Guide - AI Trip Planning Agent
+# Deployment Guide - Hodos
 
 ## Deploy to Streamlit Cloud (FREE)
 
@@ -10,7 +10,7 @@
 ```bash
 git init
 git add .
-git commit -m "Initial commit - AI Trip Planning Agent"
+git commit -m "Initial commit - Hodos"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 git push -u origin main

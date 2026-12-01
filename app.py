@@ -1,4 +1,4 @@
-"""Streamlit UI for Trip Planning Agent"""
+"""Streamlit UI for Hodos, the AI trip planning agent"""
 import streamlit as st
 import os
 from dotenv import load_dotenv
@@ -9,14 +9,14 @@ load_dotenv()
 
 # Page configuration
 st.set_page_config(
-    page_title="AI Trip Planner",
+    page_title="Hodos - AI Trip Planner",
     page_icon="✈️",
     layout="wide"
 )
 
 # Title and description
-st.title("✈️ AI Trip Planning Agent")
-st.markdown("Plan your perfect trip with AI-powered recommendations and real-time data!")
+st.title("✈️ Hodos")
+st.markdown("Your AI trip planning agent. Plan your perfect trip with AI-powered recommendations and real-time data!")
 
 # Sidebar for API keys
 with st.sidebar:

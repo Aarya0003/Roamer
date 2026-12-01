@@ -1,13 +1,13 @@
 @echo off
 echo ========================================
-echo AI Trip Planning Agent - Deployment
+echo Hodos - Deployment
 echo ========================================
 echo.
 
 echo Step 1: Initialize Git Repository
 git init
 git add .
-git commit -m "Initial commit - AI Trip Planning Agent"
+git commit -m "Initial commit - Hodos"
 git branch -M main
 
 echo.
