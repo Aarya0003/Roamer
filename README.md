@@ -1,8 +1,8 @@
-# Hodos
+# Roamer
 
-*(formerly AI Trip Planning Agent)*
+*(formerly Hodos, earlier AI Trip Planning Agent)*
 
-**Hodos** (Greek *hodós*: road, way; the root of "method") is an intelligent trip planning agent built with MCP (Model Context Protocol), Streamlit, LangChain, and Gemini AI that helps users plan trips by combining LLM reasoning with real-time data.
+**Roamer** is an intelligent trip planning agent built with MCP (Model Context Protocol), Streamlit, LangChain, and Gemini AI that helps users plan trips by combining LLM reasoning with real-time data.
 
 ## Features
 
@@ -67,7 +67,7 @@ requirements.txt    # Python dependencies
 .env               # API keys (create from .env.example)
 ```
 
-## Extending Hodos
+## Extending Roamer
 
 ### Add Real Flight API
 

@@ -1,4 +1,4 @@
-# Deployment Guide - Hodos
+# Deployment Guide - Roamer
 
 ## Deploy to Streamlit Cloud (FREE)
 
@@ -10,7 +10,7 @@
 ```bash
 git init
 git add .
-git commit -m "Initial commit - Hodos"
+git commit -m "Initial commit - Roamer"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 git push -u origin main

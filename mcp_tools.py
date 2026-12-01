@@ -1,4 +1,4 @@
-"""MCP Tools for Hodos (trip planning agent)"""
+"""MCP Tools for Roamer (trip planning agent)"""
 import os
 import requests
 from datetime import datetime, timedelta

@@ -1,4 +1,4 @@
-"""Hodos trip planning agent using LangChain and Multiple LLM Providers"""
+"""Roamer trip planning agent using LangChain and Multiple LLM Providers"""
 import os
 from datetime import datetime, timedelta
 from typing import Dict, Any

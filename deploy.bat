@@ -1,13 +1,13 @@
 @echo off
 echo ========================================
-echo Hodos - Deployment
+echo Roamer - Deployment
 echo ========================================
 echo.
 
 echo Step 1: Initialize Git Repository
 git init
 git add .
-git commit -m "Initial commit - Hodos"
+git commit -m "Initial commit - Roamer"
 git branch -M main
 
 echo.
