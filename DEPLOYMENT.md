@@ -27,8 +27,8 @@ git push -u origin main
 7. Add your secrets (API keys):
 
 ```toml
-GOOGLE_API_KEY = "AIzaSyBQNQT07htA0CN7gMp_xfiMTQuZUqA1yeE"
-OPENWEATHER_API_KEY = "bc2007fda77eb2443418c48c688c1460"
+GOOGLE_API_KEY = "<your-google-api-key>"
+OPENWEATHER_API_KEY = "<your-openweather-api-key>"
 GROQ_API_KEY = "your_groq_api_key_if_you_have_one"
 ```
 
